@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "searchrelete",
+        "uuid": 13340516,
+        "checksum": "5qqtx"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
